@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "innon — Vefsíðugerð fyrir íslensk fyrirtæki",
+    "description": "Við sérhæfum okkur í vefsíðugerð fyrir lítil og meðalstór fyrirtæki á Íslandi. Fast verð, hröð afhending og tvítyngdar síður.",
+    "ogLocale": "is_IS"
+  },
+  "nav": {
+    "about": "Um okkur",
+    "services": "Þjónusta",
+    "work": "Verkefni",
+    "pricing": "Verð",
+    "contact": "Hafa samband"
+  },
+  "hero": {
+    "heading": "Vefsíður sem skila árangri",
+    "subtitle": "Við byggjum hraðvirkar, fallegegar vefsíður fyrir íslensk fyrirtæki — á föstu verði, án falins kostnaðar.",
+    "cta": "Hafa samband",
+    "pricing": "Skoða verð"
+  },
+  "about": {
+    "label": "Um okkur",
+    "heading": "Einfalt, heiðarlegt og skilvirkt",
+    "text": "Við erum lítil vefstofa í Reykjavík sem sérhæfir sig í vefsíðugerð fyrir íslensk fyrirtæki. Við trúum á gagnsæi — fast verð, skýr tímalína og engin óvænt gjöld. Hvort sem þú þarft einfalt landing page eða heildstæða vefviðveru, við sjáum um allt frá hönnun til hýsingu.",
+    "stat1Label": "Fast verð",
+    "stat1Value": "Fast verð",
+    "stat2Label": "Tvítyngdar síður",
+    "stat2Value": "IS / EN",
+    "stat3Label": "Hröð afhending",
+    "stat3Value": "1 dagur"
+  },
+  "services": {
+    "label": "Þjónusta",
+    "heading": "Hvað getum við gert fyrir þig?",
+    "items": {
+      "web": {
+        "title": "Vefsíðugerð",
+        "description": "Sérhannaðar vefsíður sem líta vel út á öllum tækjum og skila viðskiptavinum."
+      },
+      "seo": {
+        "title": "SEO",
+        "description": "Leitarvélabestun sem hjálpar þér að birtast efst í leitarniðurstöðum á Google."
+      },
+      "bilingual": {
+        "title": "Tvítyngdar síður",
+        "description": "Vefsíður á íslensku og ensku — náðu til fleiri viðskiptavina."
+      },
+      "cms": {
+        "title": "Efnisstjórnun",
+        "description": "Einfalt viðmót til að uppfæra texta, myndir og efni á síðunni þinni."
+      },
+      "fast": {
+        "title": "Hraðvirkt",
+        "description": "Hraðvirkar síður sem hlaðast á sekúndubrotum — betra fyrir notendur og SEO."
+      },
+      "hosting": {
+        "title": "Hýsing og umsjón",
+        "description": "Við sjáum um hýsingu, uppfærslur og tæknilegan stuðning svo þú getir einbeitt þér að rekstrinum."
+      }
+    }
+  },
+  "pricing": {
+    "label": "Verð",
+    "heading": "Veldu pakkann sem hentar þér",
+    "monthly": "á mánuði",
+    "buildFee": "Uppsetningargjald",
+    "cta": "Byrja",
+    "featured": "Vinsælast",
+    "plans": {
+      "landing": {
+        "name": "Landing",
+        "description": "Smíðað, sett upp, tilbúið",
+        "features": ["Ein skrunanlega síða", "Farsímavænt", "Vercel hýsing + lén", "Ekkert CMS — efni er fast, uppfærslur rukkaðar sérstaklega"]
+      },
+      "presence": {
+        "name": "Presence",
+        "description": "Heildstæð vefsíða sem þú stjórnar sjálf/ur",
+        "features": ["Allt í Landing, auk:", "Margar síður og hlutar", "Sanity CMS — uppfærðu efni sjálf/ur", "Grunn SEO bestun"]
+      },
+      "premium": {
+        "name": "Premium",
+        "description": "Allt, auk þess að ná til fleiri viðskiptavina",
+        "features": ["Allt í Presence, auk:", "Íslensk og ensk útgáfa", "Ítarleg SEO uppsetning"]
+      }
+    }
+  },
+  "contact": {
+    "label": "Hafa samband",
+    "heading": "Við heyrum gjarnan frá þér",
+    "text": "Sendu okkur línu og við svörum innan sólarhrings.",
+    "email": "Netfang",
+    "phone": "Sími",
+    "location": "Staðsetning",
+    "locationValue": "Reykjavík, Ísland",
+    "form": {
+      "name": "Nafn",
+      "namePlaceholder": "Fullt nafn",
+      "company": "Fyrirtæki",
+      "companyPlaceholder": "Nafn fyrirtækis",
+      "email": "Netfang",
+      "emailPlaceholder": "þitt@netfang.is",
+      "phoneLine": "Sími",
+      "phonePlaceholder": "Valfrjálst",
+      "service": "Þjónusta",
+      "servicePlaceholder": "Veldu þjónustu",
+      "serviceOptions": {
+        "new_site": "Ný vefsíða",
+        "redesign": "Endurnýjun á vefsíðu",
+        "cms": "Efnisstjórnunarkerfi",
+        "other": "Annað"
+      },
+      "budget": "Fjárhagsáætlun",
+      "budgetPlaceholder": "Veldu bil",
+      "budgetOptions": {
+        "under_200": "Undir 200.000 kr.",
+        "200_400": "200.000 – 400.000 kr.",
+        "over_400": "Yfir 400.000 kr.",
+        "unsure": "Veit ekki ennþá"
+      },
+      "message": "Skilaboð",
+      "messagePlaceholder": "Segðu okkur meira um verkefnið þitt...",
+      "submit": "Senda fyrirspurn",
+      "sending": "Sendi...",
+      "success": "Takk! Við höfum móttekið fyrirspurn þína og svörum fljótlega.",
+      "error": "Villa kom upp. Vinsamlegast reyndu aftur eða sendu okkur tölvupóst beint."
+    }
+  },
+  "footer": {
+    "copyright": "© {year} innon. Öll réttindi áskilin."
+  },
+  "work": {
+    "title": "Verk — innon",
+    "description": "Verkefni okkar eru á leiðinni. Hafðu samband til að fá frekari upplýsingar.",
+    "heading": "Verkefni á leiðinni",
+    "text": "Við erum að vinna í spennandi verkefnum sem við hlökkum til að deila. Hafðu samband ef þú vilt vita meira.",
+    "cta": "Hafa samband"
+  }
+}

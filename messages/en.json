@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "innon — Web Design for Icelandic Businesses",
+    "description": "We specialize in web design for small and medium businesses in Iceland. Fixed pricing, fast delivery, and bilingual websites.",
+    "ogLocale": "en_US"
+  },
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "work": "Work",
+    "pricing": "Pricing",
+    "contact": "Get in touch"
+  },
+  "hero": {
+    "heading": "Websites that deliver results",
+    "subtitle": "We build fast, beautiful websites for Icelandic businesses — at a fixed price, with no hidden fees.",
+    "cta": "Get in touch",
+    "pricing": "See pricing"
+  },
+  "about": {
+    "label": "About",
+    "heading": "Simple, honest, and effective",
+    "text": "We are a small web studio in Reykjavík specializing in web design for Icelandic businesses. We believe in transparency — fixed pricing, clear timelines, and no surprise fees. Whether you need a simple landing page or a full web presence, we handle everything from design to hosting.",
+    "stat1Label": "Fixed pricing",
+    "stat1Value": "Fixed pricing",
+    "stat2Label": "Bilingual sites",
+    "stat2Value": "IS / EN",
+    "stat3Label": "Fast delivery",
+    "stat3Value": "1 day"
+  },
+  "services": {
+    "label": "Services",
+    "heading": "What can we do for you?",
+    "items": {
+      "web": {
+        "title": "Web Design",
+        "description": "Custom websites that look great on all devices and convert visitors into customers."
+      },
+      "seo": {
+        "title": "SEO",
+        "description": "Search engine optimization to help you rank at the top of Google results."
+      },
+      "bilingual": {
+        "title": "Bilingual Sites",
+        "description": "Websites in Icelandic and English — reach more customers."
+      },
+      "cms": {
+        "title": "Content Management",
+        "description": "A simple interface to update text, images, and content on your website."
+      },
+      "fast": {
+        "title": "Performance",
+        "description": "Lightning-fast pages that load in a fraction of a second — better for users and SEO."
+      },
+      "hosting": {
+        "title": "Hosting & Maintenance",
+        "description": "We handle hosting, updates, and technical support so you can focus on your business."
+      }
+    }
+  },
+  "pricing": {
+    "label": "Pricing",
+    "heading": "Choose the plan that fits you",
+    "monthly": "per month",
+    "buildFee": "Setup fee",
+    "cta": "Get started",
+    "featured": "Most popular",
+    "plans": {
+      "landing": {
+        "name": "Landing",
+        "description": "Build it, launch it, done",
+        "features": ["Single scrollable page", "Mobile responsive", "Vercel hosting + domain setup", "No CMS — content is fixed, updates billed per request"]
+      },
+      "presence": {
+        "name": "Presence",
+        "description": "A full multi-page site you can manage",
+        "features": ["Everything in Landing, plus:", "Multiple pages & sections", "Sanity CMS — update content yourself", "Basic on-page SEO"]
+      },
+      "premium": {
+        "name": "Premium",
+        "description": "Everything, plus reach more customers",
+        "features": ["Everything in Presence, plus:", "Icelandic & English versions", "Advanced SEO setup"]
+      }
+    }
+  },
+  "contact": {
+    "label": "Get in touch",
+    "heading": "We'd love to hear from you",
+    "text": "Send us a message and we'll get back to you within 24 hours.",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "locationValue": "Reykjavík, Iceland",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Full name",
+      "company": "Company",
+      "companyPlaceholder": "Company name",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "phoneLine": "Phone",
+      "phonePlaceholder": "Optional",
+      "service": "Service",
+      "servicePlaceholder": "Select a service",
+      "serviceOptions": {
+        "new_site": "New website",
+        "redesign": "Website redesign",
+        "cms": "Content management system",
+        "other": "Other"
+      },
+      "budget": "Budget",
+      "budgetPlaceholder": "Select a range",
+      "budgetOptions": {
+        "under_200": "Under 200,000 ISK",
+        "200_400": "200,000 – 400,000 ISK",
+        "over_400": "Over 400,000 ISK",
+        "unsure": "Not sure yet"
+      },
+      "message": "Message",
+      "messagePlaceholder": "Tell us more about your project...",
+      "submit": "Send inquiry",
+      "sending": "Sending...",
+      "success": "Thank you! We've received your inquiry and will respond shortly.",
+      "error": "Something went wrong. Please try again or email us directly."
+    }
+  },
+  "footer": {
+    "copyright": "© {year} innon. All rights reserved."
+  },
+  "work": {
+    "title": "Work — innon",
+    "description": "Our portfolio is coming soon. Get in touch for more information.",
+    "heading": "Portfolio coming soon",
+    "text": "We're working on exciting projects that we can't wait to share. Get in touch if you'd like to learn more.",
+    "cta": "Get in touch"
+  }
+}

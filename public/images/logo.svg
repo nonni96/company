@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400&amp;display=swap');
+      .logo {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        font-size: 72px;
+        fill: #2d2d2d;
+        letter-spacing: -1px;
+      }
+    </style>
+  </defs>
+  <text class="logo" x="50%" y="88" text-anchor="middle">[innon]</text>
+</svg>
